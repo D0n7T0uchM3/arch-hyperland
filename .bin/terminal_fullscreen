@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Fullscreen terminal — Wayland/Hyprland compatible alacritty flags
+
+alacritty \
+    --app-id 'terminal_fullscreen' \
+    -o 'window.padding.x=45' \
+    -o 'window.padding.y=45' \
+    -o 'window.opacity=1.0' \
+    -o 'window.startup_mode=Fullscreen'

@@ -1,0 +1,223 @@
+/* ────────────────────────────────────────────────────────────────
+   Waybar – Catppuccin Macchiato
+   Ported from polybar colors.ini + modules.ini
+   ──────────────────────────────────────────────────────────────── */
+
+/* ── Palette (Catppuccin Macchiato) ─────────────────────────── */
+/* base:     #24273a   surface0:  #363a4f   surface1: #494d64    */
+/* text:     #cad3f5   subtext1:  #b8c0e0   overlay1: #8087a2    */
+/* mauve:    #c6a0f6   blue:      #8aadf4   teal:     #8bd5ca    */
+/* green:    #a6da95   yellow:    #eed49f   peach:    #f5a97f    */
+/* red:      #ed8796   focused:   #7899FA                        */
+
+* {
+    font-family:  "CaskaydiaMono Nerd Font", "Symbols Nerd Font", sans-serif;
+    font-size:    13px;
+    font-weight:  bold;
+    border:       none;
+    border-radius: 0;
+    min-height:   0;
+    margin:       0;
+    padding:      0;
+}
+
+window#waybar {
+    background-color: #24273a;
+    color:            #adb1b9;
+    transition-duration: 0.2s;
+}
+
+/* ── Tooltips ────────────────────────────────────────────────── */
+tooltip {
+    background-color: #1e2030;
+    border:           2px solid #7899FA;
+    border-radius:    8px;
+    color:            #cad3f5;
+}
+tooltip label {
+    color: #cad3f5;
+}
+
+/* ── Workspaces pill (matching polybar round-left/right + bspwm module) ── */
+#workspaces {
+    background-color: #494d64;
+    border-radius:    6px;
+    margin:           2px 4px;
+    padding:          0 4px;
+}
+
+#workspaces button {
+    background-color: transparent;
+    color:            #cad3f5;
+    padding:          0 6px;
+    min-width:        0;
+    border-radius:    4px;
+    transition:       background 0.15s;
+}
+
+#workspaces button.active {
+    color:            #cad3f5;
+    background-color: rgba(120, 153, 250, 0.25);
+    border-bottom:    2px solid #c6a0f6;
+}
+
+#workspaces button.occupied {
+    color:            #646870;
+}
+
+#workspaces button.urgent {
+    color:            #8bd5ca;
+    background-color: rgba(139, 213, 202, 0.15);
+}
+
+#workspaces button:hover {
+    background-color: rgba(120, 153, 250, 0.15);
+    color:            #cad3f5;
+}
+
+/* ── Launcher icon ───────────────────────────────────────────── */
+#custom-launcher {
+    color:        #61afef;
+    padding:      0 6px;
+    font-size:    16px;
+}
+
+/* ── Center modules – same colors as polybar ─────────────────── */
+#temperature {
+    color:   #a4ebf3;
+    padding: 0 6px;
+}
+
+#temperature.critical {
+    color: #ed8796;
+}
+
+#memory {
+    color:   #d19a66;
+    padding: 0 6px;
+}
+
+#cpu {
+    color:   #989cff;
+    padding: 0 6px;
+}
+
+#custom-nvidia-mem {
+    color:   #A6D189;
+    padding: 0 6px;
+}
+
+#custom-nvidia {
+    color:   #c6a0f6;
+    padding: 0 6px;
+}
+
+#disk {
+    color:   #cad3f5;
+    padding: 0 6px;
+}
+
+#custom-uptime {
+    color:   #f5a97f;
+    padding: 0 6px;
+}
+
+#custom-processes {
+    color:   #b8c0e0;
+    padding: 0 6px;
+}
+
+/* ── Right modules ───────────────────────────────────────────── */
+
+/* Battery */
+#battery {
+    background-color: #2b2f37;
+    color:            #b8c0e0;
+    padding:          0 8px;
+    border-radius:    4px;
+    margin:           2px 2px;
+}
+
+#battery.good,
+#battery.full {
+    color: #A0E8A2;
+}
+
+#battery.warning {
+    color: #eed49f;
+}
+
+#battery.critical {
+    color: #ed8796;
+}
+
+#battery.charging {
+    color: #8aadf4;
+}
+
+/* Backlight */
+#backlight {
+    color:   #61afef;
+    padding: 0 6px;
+}
+
+/* Volume */
+#pulseaudio {
+    color:   #adb1b9;
+    padding: 0 6px;
+}
+
+#pulseaudio.muted {
+    color: #d35f5e;
+}
+
+/* Keyboard layout */
+#language {
+    color:   #ffffff;
+    padding: 0 6px;
+}
+
+/* Clock – matching polybar time module pill (#494d64 background) */
+#clock {
+    background-color: #494d64;
+    color:            #8bd5ca;
+    padding:          0 10px;
+    border-radius:    6px;
+    margin:           2px 2px;
+}
+
+/* Network */
+#network {
+    color:   #A3BE8C;
+    padding: 0 6px;
+}
+
+#network.disconnected {
+    color: #D35F5E;
+}
+
+/* Bluetooth – matching polybar bluetooth pill (#181926 background) */
+#bluetooth {
+    background-color: #181926;
+    color:            #8bd5ca;
+    padding:          0 10px;
+    border-radius:    6px;
+    margin:           2px 2px;
+}
+
+#bluetooth.connected {
+    color: #a6da95;
+}
+
+/* Power button */
+#custom-power {
+    color:   #d35f5e;
+    padding: 0 8px;
+    font-size: 15px;
+}
+
+/* Weather */
+#custom-weather {
+    color:   #8bd5ca;
+    padding: 0 10px;
+}

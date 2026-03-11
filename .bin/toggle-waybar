@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Toggle waybar visibility (replaces toggle-polybar from bspwm setup)
+
+if pgrep -x waybar > /dev/null; then
+    killall waybar
+else
+    waybar &
+fi

@@ -1,0 +1,80 @@
+/* ────────────────────────────────────────────────────────────────
+   wlogout – Catppuccin Macchiato
+   ──────────────────────────────────────────────────────────────── */
+
+* {
+    font-family: "CaskaydiaMono Nerd Font", sans-serif;
+    background-image: none;
+}
+
+window {
+    background-color: rgba(36, 39, 58, 0.92);  /* base #24273a */
+}
+
+button {
+    color:            #cad3f5;
+    background-color: rgba(54, 58, 79, 0.85);  /* surface0 #363a4f */
+    border:           2px solid #494d64;        /* surface1 */
+    border-radius:    12px;
+    margin:           10px;
+    font-size:        18px;
+    font-weight:      bold;
+    transition:       background 0.2s, border 0.2s, color 0.2s;
+}
+
+button:hover {
+    background-color: rgba(73, 77, 100, 0.95);  /* surface1 #494d64 */
+    border-color:     #7899FA;
+    color:            #cad3f5;
+}
+
+button:focus {
+    outline:          none;
+    border-color:     #7899FA;
+}
+
+/* Per-button accent colours (matching bspwm polybar icon colours) */
+#lock {
+    background-image: url("/usr/share/wlogout/icons/lock.png");
+    background-repeat: no-repeat;
+    background-position: center top 30%;
+    background-size: 60px;
+    padding-top: 100px;
+}
+#lock:hover     { border-color: #8aadf4; color: #8aadf4; }  /* blue */
+
+#logout {
+    background-image: url("/usr/share/wlogout/icons/logout.png");
+    background-repeat: no-repeat;
+    background-position: center top 30%;
+    background-size: 60px;
+    padding-top: 100px;
+}
+#logout:hover   { border-color: #f5a97f; color: #f5a97f; }  /* peach */
+
+#suspend {
+    background-image: url("/usr/share/wlogout/icons/suspend.png");
+    background-repeat: no-repeat;
+    background-position: center top 30%;
+    background-size: 60px;
+    padding-top: 100px;
+}
+#suspend:hover  { border-color: #8bd5ca; color: #8bd5ca; }  /* teal */
+
+#reboot {
+    background-image: url("/usr/share/wlogout/icons/reboot.png");
+    background-repeat: no-repeat;
+    background-position: center top 30%;
+    background-size: 60px;
+    padding-top: 100px;
+}
+#reboot:hover   { border-color: #eed49f; color: #eed49f; }  /* yellow */
+
+#shutdown {
+    background-image: url("/usr/share/wlogout/icons/shutdown.png");
+    background-repeat: no-repeat;
+    background-position: center top 30%;
+    background-size: 60px;
+    padding-top: 100px;
+}
+#shutdown:hover { border-color: #ed8796; color: #ed8796; }  /* red */

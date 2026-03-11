@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Set a random wallpaper on all monitors using hyprpaper IPC
+
+WALLPAPER_DIR="$HOME/Images"
+
+# Pick a random image
+wallpaper=$(find "$WALLPAPER_DIR" -maxdepth 1 -type f \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" \) | shuf -n 1)
+
+if [[ -z "$wallpaper" ]]; then
+    notify-send "random_wallpaper" "No wallpapers found in $WALLPAPER_DIR"
+    exit 1
+fi
+
+# Preload and apply to every connected monitor
+hyprctl monitors -j | \
+    python3 -c "
+import sys, json
+monitors = json.load(sys.stdin)
+for m in monitors:
+    print(m['name'])
+" | while read -r monitor; do
+    hyprctl hyprpaper preload  "$wallpaper"
+    hyprctl hyprpaper wallpaper "$monitor,$wallpaper"
+done
+
+notify-send "Wallpaper" "$(basename "$wallpaper")" --icon="$wallpaper"

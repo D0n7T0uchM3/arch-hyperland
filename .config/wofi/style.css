@@ -1,0 +1,89 @@
+/* ────────────────────────────────────────────────────────────────
+   Wofi – Catppuccin Macchiato
+   Matching rofi catppuccin.rasi colors and layout
+   ──────────────────────────────────────────────────────────────── */
+
+/* Same variables as rofi catppuccin.rasi */
+/* bg-col:      #1E1D2F  (dark base)                              */
+/* fg-col:      #D9E0EE  (text)                                   */
+/* fg-col2:     #F28FAD  (selected text / pink)                   */
+/* selected:    #494d64  (surface1 highlight)                     */
+/* border:      #7899FA  (focused border)                         */
+
+* {
+    font-family:  "CaskaydiaMono Nerd Font", "Symbols Nerd Font", sans-serif;
+    font-size:    14px;
+}
+
+window {
+    background-color: #1E1D2F;
+    border:           10px solid #7899FA;
+    border-radius:    10px;
+    color:            #D9E0EE;
+}
+
+/* Search input */
+#input {
+    background-color: #1E1D2F;
+    color:            #D9E0EE;
+    border:           none;
+    border-radius:    5px;
+    padding:          8px 12px;
+    margin:           20px 10px 0 10px;
+    outline:          none;
+}
+
+#input:focus {
+    border: none;
+    outline: none;
+}
+
+/* Scrollable list */
+#scroll {
+    margin:     10px 10px 10px 20px;
+}
+
+/* Individual entry */
+#entry {
+    background-color: #1E1D2F;
+    color:            #D9E0EE;
+    padding:          5px 8px;
+    border-radius:    4px;
+}
+
+#entry:selected {
+    background-color: #494d64;
+    color:            #F28FAD;
+    border-radius:    4px;
+    outline:          none;
+    border:           none;
+}
+
+#entry:hover {
+    background-color: #363a4f;
+}
+
+/* App icon */
+#img {
+    margin-right: 6px;
+}
+
+/* App name */
+#text {
+    color: inherit;
+}
+
+#text:selected {
+    color: #F28FAD;
+}
+
+/* Outer container */
+#outer-box {
+    background-color: #1E1D2F;
+    padding:          4px;
+}
+
+/* Inner box holding the list */
+#inner-box {
+    background-color: #1E1D2F;
+}
